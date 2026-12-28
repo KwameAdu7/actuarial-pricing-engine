@@ -35,7 +35,7 @@ This repository contains a dynamic, interactive Excel-based pricing engine. The 
 
 ## How to Use
 
-1. Download the `.xlsx` file from this repository.
+1. Download the `PremiumCalc Actuarial Pricing Engine.xlsx` file from this repository.
 
 2. Open the file in Microsoft Excel.
 
