@@ -18,7 +18,7 @@ This repository contains a dynamic, interactive Excel-based pricing engine. The 
 
 ## Files in this Repository
 
-* `Actuarial_Pricing_Engine.xlsx`: The main interactive Excel workbook containing the dashboard, actuarial calculations, and final indications.
+* `PremiumCalc_Actuarial_Pricing_Engine.xlsx`: The main interactive Excel workbook containing the dashboard, actuarial calculations, and final indications.
 
 * `classification_ratemaking_project_data.csv`: The raw historical loss, exposure, and expense data driving the engine.
 
@@ -35,7 +35,7 @@ This repository contains a dynamic, interactive Excel-based pricing engine. The 
 
 ## How to Use
 
-1. Download the `PremiumCalc Actuarial Pricing Engine.xlsx` file from this repository.
+1. Download the `PremiumCalc_Actuarial_Pricing_Engine.xlsx` file from this repository.
 
 2. Open the file in Microsoft Excel.
 
