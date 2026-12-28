@@ -47,7 +47,7 @@ This repository contains a dynamic, interactive Excel-based pricing engine. The 
 5. Select the Policy year.
 
 7. Observe how the list below are automatically recalculate based on the selected class's historical experience and policy year.
-   - **Credibility Z-score**
+   - **Credibility factor(Z)**
    - **Final indicated premium**
    - **Development triangle** (from the development tab or select from left sided list)
    - **Trend factors** (from the trend factor tab or select from the left sided list)
