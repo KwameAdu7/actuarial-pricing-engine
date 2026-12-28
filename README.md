@@ -1,4 +1,3 @@
-
 # Actuarial Pricing Engine: Classification Ratemaking
 
 ## Overview
@@ -27,7 +26,7 @@ This repository contains a dynamic, interactive Excel-based pricing engine. The 
 
 1. **Loss Development:** The chain ladder method is applied to incurred losses. A tail factor of 1.000 is selected for the 60-to-Ultimate period.
 
-2. **Trend:** The model projects from the midpoint of each historical Accident Year to the midpoint of the proposed policy year, compounding both annual frequency and severity trends.
+2. **Trend:** The model projects from the midpoint of each historical Accident Year to the average loss date of the proposed policy year, compounding both annual frequency and severity trends. The average loss date is the end of the policy year, assuming 12-month policies written evenly through the year. This can be changed with the "Extra trend years" input on the Trend Projection tab. Projected losses include a loss adjustment expense (LAE) provision.
 
 3. **Credibility:** $Z = \min\left(1.0, \sqrt{\frac{\text{Reported Claims}}{1082}}\right)$. The complement of credibility is the All-Class pure premium.
 
@@ -46,10 +45,30 @@ This repository contains a dynamic, interactive Excel-based pricing engine. The 
    
 5. Select the Policy year.
 
-7. Observe how the list below are automatically recalculate based on the selected class's historical experience and policy year.
-   - **Credibility factor(Z)**
+6. Observe how the items below automatically recalculate based on the selected class and policy year.
+   - **Credibility factor (Z)**
    - **Final indicated premium**
    - **Development triangle** (from the development tab or select from left sided list)
    - **Trend factors** (from the trend factor tab or select from the left sided list)
+
+## Worked Example
+
+Class A (Preferred Urban), policy year 2027:
+
+| Item | Value |
+|---|---|
+| Credibility factor (Z) | 100% |
+| Credibility weighted pure premium | $593.22 |
+| Fixed expense | $55.00 |
+| Permissible loss ratio | 71% |
+| **Indicated premium** | **$912.99** |
+| Current premium | $780.00 |
+| Indicated change | +17.05% |
+
+## Limitations
+
+* The raw data does not identify catastrophe losses, so no separate catastrophe load is included.
+* The 1,082-claim standard is based on claim frequency only. It does not reflect variation in claim size.
+* The complement of credibility is the all-class pure premium, which is not adjusted for differences between classes. This affects Classes E and F, which have less than 100% credibility.
 
 *Disclaimer: This project was built for educational/demonstration purposes to showcase classification ratemaking techniques.*
